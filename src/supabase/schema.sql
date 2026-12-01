@@ -1,0 +1,11 @@
+-- =====================================================================
+-- NOTE: Phase 5 split the production database setup into modular
+-- migrations located inside the root `supabase/` directory:
+--
+--   1. supabase/migrations/0001_initial_schema.sql
+--   2. supabase/migrations/0002_rls_and_security.sql
+--   3. supabase/migrations/0003_storage_buckets.sql
+--   4. supabase/seed.sql
+--
+-- Please follow docs/SUPABASE_SETUP.md to execute them in order.
+-- =====================================================================

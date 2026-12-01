@@ -1,0 +1,86 @@
+import {
+  LayoutDashboard,
+  ShoppingBag,
+  UtensilsCrossed,
+  ChefHat,
+  Users,
+  CreditCard,
+  BarChart3,
+  UserCog,
+  Sparkles,
+  Settings,
+} from 'lucide-react';
+import { ROUTES } from './routes';
+
+export const DASHBOARD_NAV_ITEMS = [
+  {
+    id: 'overview',
+    label: 'Overview',
+    path: ROUTES.DASHBOARD,
+    icon: LayoutDashboard,
+    badgeKey: null,
+  },
+  {
+    id: 'orders',
+    label: 'Orders',
+    path: ROUTES.ORDERS,
+    icon: ShoppingBag,
+    badgeKey: 'activeOrders',
+  },
+  {
+    id: 'menu',
+    label: 'Menu Management',
+    path: ROUTES.MENU,
+    icon: UtensilsCrossed,
+    badgeKey: null,
+  },
+  {
+    id: 'kitchen',
+    label: 'Kitchen',
+    path: ROUTES.DASHBOARD_KITCHEN,
+    icon: ChefHat,
+    badgeKey: 'kitchenOrders',
+  },
+  {
+    id: 'customers',
+    label: 'Customers',
+    path: ROUTES.CUSTOMERS,
+    icon: Users,
+    badgeKey: null,
+  },
+  {
+    id: 'payments',
+    label: 'Payments',
+    path: ROUTES.PAYMENTS,
+    icon: CreditCard,
+    badgeKey: null,
+  },
+  {
+    id: 'analytics',
+    label: 'Analytics',
+    path: ROUTES.ANALYTICS,
+    icon: BarChart3,
+    badgeKey: null,
+  },
+  {
+    id: 'staff',
+    label: 'Staff',
+    path: ROUTES.STAFF,
+    icon: UserCog,
+    badgeKey: null,
+  },
+  {
+    id: 'automation',
+    label: 'AI Automation',
+    path: ROUTES.AUTOMATION,
+    icon: Sparkles,
+    highlight: true,
+  },
+  {
+    id: 'settings',
+    label: 'Settings',
+    path: ROUTES.SETTINGS,
+    icon: Settings,
+    badgeKey: null,
+  },
+];

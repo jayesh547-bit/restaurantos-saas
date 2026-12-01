@@ -1,0 +1,51 @@
+/* RestaurantOS Design Tokens & Aesthetic Definitions */
+
+:root {
+  --color-bg-base: #FAF8FE;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-lavender: #F4F0FC;
+  --color-bg-lavender-subtle: #FAF8FE;
+
+  --color-burgundy: #720F2A;
+  --color-burgundy-hover: #5A0D23;
+  --color-burgundy-dark: #380514;
+
+  --color-magenta: #DB2777;
+  --color-magenta-hover: #BE185D;
+  --color-magenta-glow: rgba(219, 39, 119, 0.25);
+
+  --color-purple-subtle: #A78BFA;
+  --color-purple-border: #E8E1F5;
+
+  --color-text-primary: #1E1428;
+  --color-text-secondary: #6B5E7B;
+  --color-text-muted: #9486A6;
+
+  --shadow-soft: 0 4px 20px -2px rgba(114, 15, 42, 0.05), 0 2px 8px -2px rgba(114, 15, 42, 0.03);
+  --shadow-elevated: 0 12px 36px -4px rgba(114, 15, 42, 0.08), 0 4px 12px -2px rgba(114, 15, 42, 0.04);
+  --shadow-glass: 0 8px 32px 0 rgba(114, 15, 42, 0.06);
+}
+
+.glass-panel-refined {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(232, 225, 245, 0.85);
+  box-shadow: var(--shadow-glass);
+}
+
+.glass-card-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-elevated);
+  border-color: rgba(219, 39, 119, 0.3);
+}
+
+.text-gradient-burgundy {
+  background: linear-gradient(135deg, #720F2A 0%, #DB2777 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
